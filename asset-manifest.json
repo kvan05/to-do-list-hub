@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/to-do-list-hub/static/css/main.e58e0dc4.css",
+    "main.js": "/to-do-list-hub/static/js/main.efc2a3ab.js",
+    "static/media/desktop-dark.mp4": "/to-do-list-hub/static/media/desktop-dark.f458490f533a59b8754c.mp4",
+    "static/media/desktop-light.mp4": "/to-do-list-hub/static/media/desktop-light.600a8fef8f4d2dc990ce.mp4",
+    "static/media/googleIcon.svg": "/to-do-list-hub/static/media/googleIcon.3b46dd96a703d01c8d42324143ebb4fd.svg",
+    "index.html": "/to-do-list-hub/index.html",
+    "main.e58e0dc4.css.map": "/to-do-list-hub/static/css/main.e58e0dc4.css.map",
+    "main.efc2a3ab.js.map": "/to-do-list-hub/static/js/main.efc2a3ab.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e58e0dc4.css",
+    "static/js/main.efc2a3ab.js"
+  ]
+}
