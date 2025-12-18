@@ -1,0 +1,24 @@
+// Button
+@mixin btn() {
+  cursor: pointer;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 3px;
+  font-size: inherit;
+  text-decoration: none;
+}
+
+.btn {
+  @include btn;
+}
+
+.link {
+  @include btn;
+  padding-left: 0;
+  padding-right: 0;
+  color: var(--primary-color);
+
+  &:hover {
+    text-decoration: underline;
+  }
+}

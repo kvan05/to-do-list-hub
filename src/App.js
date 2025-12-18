@@ -1,0 +1,34 @@
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { TodoProvider } from './context/TodoContext';
+import { ToastContainer } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
+import Home from './pages/Home/Home';
+import SignIn from './pages/SignIn/SignIn';
+import Register from './pages/Register/Register';
+import ForgotPassword from './pages/ForgotPassword/ForgotPassword';
+import BackgroundMusic from './components/AudioPlayer/BackgroundMusic';
+
+
+function App() {
+  return (
+    <div className="App">
+      <TodoProvider>
+        <Router>
+          <div className="background"></div>
+          <div className='container'>
+            <Routes>
+              <Route path='/' element={<Home />} />
+              <Route path='/sign-in' element={<SignIn />} />
+              <Route path='/sign-up' element={<Register />} />
+              <Route path='/forgot-password' element={<ForgotPassword />} />
+            </Routes>
+          </div>
+        </Router>
+        <ToastContainer />
+      </TodoProvider>
+      <BackgroundMusic />
+    </div>
+  );
+}
+
+export default App;  
